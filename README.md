@@ -1,6 +1,6 @@
 # CM-ICL
 
-[TMLR 2026] Code for "Concept Mediation Enables Robust Fine-Grained Visual Understanding"
+[TMLR 2026] Code for [Concept Mediation Enables Robust Fine-Grained Visual Understanding](https://openreview.net/forum?id=bpJCnrg2ft)
 
 Classify images with LVLMs using visual concepts.
 
@@ -37,3 +37,20 @@ python -m cm_icl.api --input predictions.json --model "$API_MODEL" --output phra
 ```
 
 Omit `--max-requests` for a dry run. Repeat to resume, then use `phrases.json` as the grounding input.
+
+## Citation
+
+```bibtex
+@article{xu2026concept,
+  title   = {Concept Mediation Enables Robust Fine-Grained Visual Understanding},
+  author  = {Xu, Xinyue and Hu, Yueying and Wang, Hualiang and Hu, Lijie and
+             Liu, Weiyang and Weller, Adrian and Li, Xiaomeng},
+  journal = {Transactions on Machine Learning Research},
+  year    = {2026},
+  url     = {https://openreview.net/forum?id=bpJCnrg2ft}
+}
+```
+
+## AI disclosure
+
+We used OpenAI Codex to help organize the code in this repository.
